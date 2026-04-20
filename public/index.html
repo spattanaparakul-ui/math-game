@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกมคณิตคิดเร็ว</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🧮 คณิตคิดเร็ว</h1>
+
+    <!-- หน้าเริ่มเกม -->
+    <div id="start-screen">
+      <input type="text" id="player-name" placeholder="ใส่ชื่อของคุณ" maxlength="20">
+      <button onclick="startGame()">เริ่มเกม</button>
+    </div>
+
+    <!-- หน้าเล่นเกม -->
+    <div id="game-screen" class="hidden">
+      <div class="timer" id="timer">30</div>
+      <div class="score">คะแนน: <span id="score">0</span></div>
+      <div class="question" id="question"></div>
+      <div class="answers" id="answers"></div>
+    </div>
+
+    <!-- หน้าจบเกม -->
+    <div id="end-screen" class="hidden">
+      <h2>หมดเวลา!</h2>
+      <p>คะแนนของคุณ: <span id="final-score"></span></p>
+      <h3>🏆 ตารางคะแนน</h3>
+      <div id="leaderboard"></div>
+      <button onclick="location.reload()">เล่นใหม่</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
